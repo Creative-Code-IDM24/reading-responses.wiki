@@ -1,6 +1,7 @@
 Creative Code
 
 Reading Response Week 1 - Program or Be Programmed
+
 https://drive.google.com/drive/u/3/folders/1d3ubYqpuZbP9CT8m-YCmfHIOuo27LcWI 
 
 I am having trouble with his foundational point, that software is akin to language in that we use it to listen/speak, and read/write, program or be programmed. For one, humans can listen without speaking (such as my own proficiency in Spanish), we can read without writing.
