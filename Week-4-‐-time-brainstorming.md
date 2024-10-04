@@ -18,8 +18,10 @@ Use a for loop to display the day's activities
 Calculate the total time of each activity[i] with end[i]-start[i]
 Display each activity with a semicircle STROKE with MAP the angle of startTime to EndTime against 360 deg circle
 
+
 #Idea 2
 The beings clock. Based on the time of year and your location (in this case, Fall and NYC), I will create a clock showing the cycles of the living world around us and when they wake up and go to sleep, and when is their time of peak activity. This will be based on data gathered from research, rather than real-time calls to APIs. The time signifying "now" will always be at the 12 o'clock position.
+
 
 
 ## Pseudocode:
