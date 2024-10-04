@@ -1,7 +1,7 @@
 # Idea 1
 I would like to show time as a function of what I'm doing in the day. Right now, these categories of doing are shown in the sketch below. The clock will not be 24 hours, but will instead cycle when I brush my teeth in the morning, one of the few things I reliably do at a specific time of day. 
 
-## Pseudocode:
+### Pseudocode:
 Input activity into clock:
 Create button with dropdown menu
 IF mouse is hovering over button display dropdown
@@ -20,19 +20,21 @@ Display each activity with a semicircle STROKE with MAP the angle of startTime t
 
 
 #Idea 2
+
 The beings clock. Based on the time of year and your location (in this case, Fall and NYC), I will create a clock showing the cycles of the living world around us and when they wake up and go to sleep, and when is their time of peak activity. This will be based on data gathered from research, rather than real-time calls to APIs. The time signifying "now" will always be at the 12 o'clock position.
 
 
 
-## Pseudocode:
+### Pseudocode:
 
 
 
 
 #Idea 3
+
 Using data from: https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/realtime-air-quality/#:~:text=But%20hour%20to%20hour%2C%20there,people%20sensitive%20to%20air%20pollution. one can see that the AQI shifts drastically throughout the day. 
 ![image](https://github.com/user-attachments/assets/61e1c237-79f7-4999-8d5c-7e7ebf95da2b)
 I would like to create a clock based on this constant change. And to drive home the point that this is dangerous, I would like to display the clock data as a function of how old you would live to if all you ever breathed was air with the current AQI.
 
-## Pseudocode:
+### Pseudocode:
 
