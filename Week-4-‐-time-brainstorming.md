@@ -1,3 +1,7 @@
+
+![image](https://github.com/user-attachments/assets/88f5c87d-0661-409f-a100-c20d56716b9c)
+
+
 # Idea 1
 I would like to show time as a function of what I'm doing in the day. Right now, these categories of doing are shown in the sketch below. The clock will not be 24 hours, but will instead cycle when I brush my teeth in the morning, one of the few things I reliably do at a specific time of day. 
 
