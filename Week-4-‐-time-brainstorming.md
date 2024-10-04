@@ -19,7 +19,7 @@ Calculate the total time of each activity[i] with end[i]-start[i]
 Display each activity with a semicircle STROKE with MAP the angle of startTime to EndTime against 360 deg circle
 
 
-#Idea 2
+# Idea 2
 
 The beings clock. Based on the time of year and your location (in this case, Fall and NYC), I will create a clock showing the cycles of the living world around us and when they wake up and go to sleep, and when is their time of peak activity. This will be based on data gathered from research, rather than real-time calls to APIs. The time signifying "now" will always be at the 12 o'clock position.
 
@@ -30,7 +30,7 @@ The beings clock. Based on the time of year and your location (in this case, Fal
 
 
 
-#Idea 3
+# Idea 3
 
 Using data from: https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/realtime-air-quality/#:~:text=But%20hour%20to%20hour%2C%20there,people%20sensitive%20to%20air%20pollution. one can see that the AQI shifts drastically throughout the day. 
 ![image](https://github.com/user-attachments/assets/61e1c237-79f7-4999-8d5c-7e7ebf95da2b)
