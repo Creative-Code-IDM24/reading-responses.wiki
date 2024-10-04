@@ -26,8 +26,15 @@ The beings clock. Based on the time of year and your location (in this case, Fal
 
 
 ### Pseudocode:
+Research and input data about animal sleeping states directly into constant variables
+Create an array of all WAKINGTIMES for animal 1 - animal X
+Create an array of all SLEEPINGTIMES for animal 1 - animal X
+Create an array of the NAMES for animal 1 - animal X
 
-
+Use MINUTE() and HOUR() to find the CURRTIME
+IF CURRTIME is between any given animals' WAKINGTIME and SLEEPTIME, display that animal's specified color or symbol at the 12 noon position on the clock
+At the next CURRTIME, shift everything drawn at the previous CURRTIME 1 degree clockwise on the circle
+repeat this until all data points are shifted 1 degree clockwise on the clock.
 
 
 # Idea 3
@@ -37,4 +44,17 @@ Using data from: https://a816-dohbesp.nyc.gov/IndicatorPublic/data-features/real
 I would like to create a clock based on this constant change. And to drive home the point that this is dangerous, I would like to display the clock data as a function of how old you would live to if all you ever breathed was air with the current AQI.
 
 ### Pseudocode:
+DEFINE 2 arrays linking specific AQI thresholds to specific years off life
+
+Use MINUTE() and HOUR() to find the CURRTIME
+Use API KEY to read data to the CURRAQI for the CURRTIME
+WHILE CURRAQI < AQITHRESHOLD[i]
+i++;
+CURRAQITHRESHOLD= AQITHRESHOLD[i]
+map the CURRAQITHRESHOLD to YEARSOFFLIFE[i];
+display the graphic for YEARSOFFLIFE[i];
+COUNT++;
+
+REPEAT, shifting the previous graphic rightward 1 slot until COUNT=24, at which point start letting the previous day's data go. 
+
 
