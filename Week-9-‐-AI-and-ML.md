@@ -1,0 +1,5 @@
+The first reading this week, "https://excavating.ai/", reminded me of a conversation I had back in 2018. I was working at a fast chain's AI innovation center, and we were working with a lot of cutting edge image detection, and starting to think about the potential consequences if it continued to become part of everyday life. Back then, we discussed the need for a regulatory body for AI, a seal of approval to check if something was real in the world of deepfakes, a source to be trusted. Now more than ever we need that, and we can't have it come from Google or another FAANG company who are already the ones accelerating its use. A 3rd party governing body, democratic and diverse, is needed right now, in an age where government can't catch up quickly enough. 
+
+This article also led me down a rabbit hole about Amazon's Mechanical Turk, which led to Receipt Hog, a company that collects images of receipts, has MT workers transcribe it, and then sells the data. 
+
+It was also really interesting to see the video and the AI mesh of faces, and the protections people take against facial recognition. 
