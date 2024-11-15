@@ -1,0 +1,3 @@
+This week's piece was about the Maker movement and the obsession with new technology and new media art as a fad that doesn't contextualize Making into the broader and deeper DIY tech movement that gave birth to it. Making is a sort of white-washing and gentrification, a thing people who have time and money and education can do, rather than something that people do out of necessity.
+
+I read this as something that requires the heavy use of Amazon Prime. It is a luxury and a commodity - people can make only if they buy each fancy gizmo. The DIY movement on the other hand is often the antithesis of this. DIY means scrappy and low cost, trying to reuse as many things as possible. 
