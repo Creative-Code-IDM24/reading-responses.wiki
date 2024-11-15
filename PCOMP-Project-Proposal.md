@@ -1,4 +1,6 @@
-![WhatsApp Image 2024-11-15 at 7 48 50 AM](https://github.com/user-attachments/assets/5acb0e56-7a77-4b7f-b234-7b00e1bc570b)
+
+![WhatsApp Image 2024-11-15 at 7 48 50 AM](https://github.com/user-attachments/assets/6c485c15-1bb7-451c-9a02-efc7a3b77c2a)
+
 
 I want to create a clock that explores time perception, rather than "real" time. The clock will be consistent(ish) with the user's perceived time, so there is no longer time that flies and time that drags. Instead, all hours actually FEEL like an hour, regardless of whether or not it was an hour in outside time. The perception of time has a lot to do with mood, which in turn has to do with heartrate. It is an imperfect correlation, but I will be approximating perceived time with a wearable heartrate sensor and clock/watch. 
 
